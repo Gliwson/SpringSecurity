@@ -141,3 +141,7 @@ Desktop.ini
 .eslintcache
 /release.properties
 /pom.xml.releaseBackup
+target/
+.idea/
+*.iml
+.env
